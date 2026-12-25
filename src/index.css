@@ -43,8 +43,14 @@
   padding-top: calc(env(safe-area-inset-top) + 1rem);
 }
 
+@supports (-webkit-touch-callout: none) {
+  .pt-safe {
+    padding-top: calc(env(safe-area-inset-top) + 2rem);
+  }
+}
+
 .pb-safe {
-  padding-bottom: calc(env(safe-area-inset-bottom) + 1rem);
+  padding-bottom: max(1rem, env(safe-area-inset-bottom));
 }
 
 .ios-top-edge-guard {

@@ -121,7 +121,7 @@ export function App() {
   }
 
   return (
-    <div className="flex h-dvh flex-col overflow-hidden bg-obsidian text-bone">
+    <div className="fixed inset-0 flex flex-col overflow-hidden bg-obsidian text-bone">
       <div aria-hidden="true" className="ios-top-edge-guard" />
       <TopBar
         aspectRatio={preferences.aspectRatio}

@@ -114,7 +114,7 @@ export function ReviewView({
 
   if (!activePhoto) {
     return (
-      <div className="flex h-dvh flex-col items-center justify-center gap-4 bg-obsidian p-6 text-center">
+      <div className="fixed inset-0 flex flex-col items-center justify-center gap-4 bg-obsidian p-6 text-center">
         <p className="text-sm text-secondary">No photos captured in this session</p>
         <button
           type="button"
@@ -130,7 +130,7 @@ export function ReviewView({
   const allKept = keptPhotos.length === photos.length;
 
   return (
-    <div className="flex h-dvh flex-col overflow-hidden bg-obsidian text-bone">
+    <div className="fixed inset-0 flex flex-col overflow-hidden bg-obsidian text-bone">
       {/* Top Bar */}
       <header className="pt-safe flex shrink-0 items-center justify-between gap-4 border-b border-hairline bg-obsidian px-4 pb-3">
         <button
