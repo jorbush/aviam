@@ -108,17 +108,21 @@ export function App() {
 
   if (screen === "review") {
     return (
-      <ReviewView
-        photos={sessionPhotos}
-        onToggleKept={togglePhotoKept}
-        onSetAllKept={setAllKept}
-        onBackToCamera={() => setScreen("camera")}
-      />
+      <>
+        <div aria-hidden="true" className="ios-top-edge-guard" />
+        <ReviewView
+          photos={sessionPhotos}
+          onToggleKept={togglePhotoKept}
+          onSetAllKept={setAllKept}
+          onBackToCamera={() => setScreen("camera")}
+        />
+      </>
     );
   }
 
   return (
     <div className="flex h-dvh flex-col overflow-hidden bg-obsidian text-bone">
+      <div aria-hidden="true" className="ios-top-edge-guard" />
       <TopBar
         aspectRatio={preferences.aspectRatio}
         showGrid={preferences.showGrid}
